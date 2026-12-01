@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132f4c"><title>Haddi Buddy</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><a class="logo" href="#" data-page="home">Haddi <span>Buddy</span></a><div class="top-actions"><span id="userLabel" class="user-label">Guest</span><button id="accountBtn" class="outline">Sign in</button></div></header>
+<main id="view" class="wrap"><section class="hero"><p class="kicker">YOUR EVERYDAY DIGITAL COMPANION</p><h1>Everything you need,<br>in one friendly place.</h1><p>Stay updated, learn, get help and discover products with Haddi Buddy.</p><button class="light-btn" data-page="news">Explore updates</button></section><section class="tiles">
+<button class="tile" data-page="news"><span>📰</span><b>Daily Updates</b><small>News and everyday information</small></button>
+<button class="tile" data-page="education"><span>📚</span><b>Education</b><small>Notes, PDFs and study resources</small></button>
+<button class="tile" data-page="help"><span>🤝</span><b>Advice & Help</b><small>Guidance and useful support</small></button>
+<button class="tile" data-page="shop"><span>🛍️</span><b>Marketplace</b><small>Discover products and order</small></button>
+<button class="tile" data-page="ideas"><span>💡</span><b>Future Ideas</b><small>Suggestions and upcoming features</small></button>
+<button class="tile" data-page="account"><span>👤</span><b>My Account</b><small>Profile and order history</small></button>
+</section><div class="panel"><b>A platform that grows with you</b><p>More services can be added as Haddi Buddy develops.</p></div></main>
+<nav class="bottom"><button class="nav active" data-page="home"><i>⌂</i>Home</button><button class="nav" data-page="news"><i>▤</i>Updates</button><button class="nav" data-page="education"><i>▣</i>Education</button><button class="nav" data-page="shop"><i>◇</i>Shop</button><button class="nav" data-page="more"><i>•••</i>More</button></nav>
+
+<dialog id="authModal"><form method="dialog" class="xrow"><button class="x">×</button></form><div class="modal-body"><h2 id="authHeading">Welcome back</h2><p class="muted">Sign in or create your Haddi Buddy account.</p><div class="switch"><button id="loginMode" class="chosen">Sign in</button><button id="registerMode">Create account</button></div><form id="authForm"><label id="nameField" class="hide">Your name<input id="name" maxlength="80" autocomplete="name"></label><label>Email address<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" required minlength="10" maxlength="128" autocomplete="current-password"></label><button class="primary wide" id="authSubmit">Sign in</button><p id="authMessage" class="message" aria-live="polite"></p></form></div></dialog>
+<dialog id="eduModal"><form method="dialog" class="xrow"><button class="x">×</button></form><div class="modal-body"><h2>Education access</h2><p class="muted">Enter the shared key provided by the Haddi Buddy administrator.</p><form id="eduForm"><label>Shared access key<input id="eduKey" type="password" required autocomplete="off"></label><button class="primary wide">Unlock Education</button><p id="eduMessage" class="message" aria-live="polite"></p></form></div></dialog>
+<script src="/app.js"></script>
+</body></html>

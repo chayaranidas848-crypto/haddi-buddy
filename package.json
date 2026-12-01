@@ -1,0 +1,33 @@
+{
+  "name": "haddi-buddy",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Haddi Buddy all-in-one community platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@mmmbuto/better-sqlite3-termux": "^12.8.0-termux.1",
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "npm:@mmmbuto/better-sqlite3-termux@12.8.0-termux.1",
+    "connect-sqlite3": "^0.9.15",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "sqlite3": "^5.1.7"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true,
+    "sqlite3@5.1.7": true,
+    "@mmmbuto/better-sqlite3-termux@12.8.0-termux.1": true
+  },
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}
